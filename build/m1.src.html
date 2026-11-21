@@ -4,9 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>민코프스키 시공간 ① — 시계가 걸린 복도</title>
-<meta name="description" content="언제·어디를 점 하나로 찍고, 시간 칸만 마이너스로 세는 방. 시아·모아가 방 일곱 개를 통과하며 시공간 거리², 빛원뿔, 쌍곡선 위의 관찰자, 원인과 결과를 배우고 원인 탐정 대결을 벌입니다.">
+<meta name="description" content="언제·어디를 점 하나로 찍고, 시간 항목만 마이너스로 세는 방. 시아·모아가 방 일곱 개를 통과하며 시공간 거리², 빛원뿔, 쌍곡선 위의 관찰자, 원인과 결과를 배우고 원인 탐정 대결을 벌입니다.">
 <meta property="og:title" content="민코프스키 시공간 ① — 시계가 걸린 복도">
 <meta property="og:description" content="마이너스 하나 피타고라스 · 빛원뿔 · 쌍곡선 · 원인 탐정 대결">
+<meta property="og:image" content="https://adminmrobo.github.io/minkowski_space_lab/og/m1.webp">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="article">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
@@ -46,21 +49,21 @@
 <header class="hero" id="top"><div class="wrap">
   <div class="eyebrow">공간 시리즈 세 번째 복도 · ① 시계가 걸린 복도 · 1~7번 방 + 대결</div>
   <h1>민코프스키 시공간 ① — 시계가 걸린 복도</h1>
-  <p class="question">시간 칸 하나만 빼서 세면, 두 사건 사이 "거리"는 무엇을 알려 줄까?</p>
-  <p class="lead">이 복도의 규칙은 하나뿐입니다. <b>빛보다 빠른 소식은 없다.</b> 그래서 두 사건 사이에 "빛이 제때 닿을 수 있었나"를 재는 자를 만듭니다. 그 자는 앞 복도의 피타고라스와 거의 같고, <b>시간 칸 하나만 뺍니다</b>. 결과가 음수면 닿고, 양수면 못 닿아요. 시아·모아와 함께 방 일곱 개를 하나씩 지나갑니다.</p>
+  <p class="question">시간 항목 하나만 빼서 세면, 두 사건 사이 "거리"는 무엇을 알려 줄까?</p>
+  <p class="lead">이 복도의 규칙은 하나뿐입니다. <b>빛보다 빠른 소식은 없다.</b> 그래서 두 사건 사이에 "빛이 제때 닿을 수 있었나"를 재는 자를 만듭니다. 그 자는 앞 복도의 피타고라스와 거의 같고, <b>시간 항목 하나만 뺍니다</b>. 결과가 음수면 닿고, 양수면 못 닿아요. 시아·모아와 함께 방 일곱 개를 하나씩 지나갑니다.</p>
   <p class="byline">글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a> · 2026-11-20 · v1.0</p>
   <div class="three"><b>처음 오신 분께 — 이 페이지를 3줄로</b><ol>
     <li><b>무엇을</b>: "언제·어디"를 점 하나로 찍고, 두 점 사이의 시공간 거리²를 재는 법을 봅니다.</li>
     <li><b>왜 중요한가</b>: 이 값의 부호로 "원인이 될 수 있나"를 판정합니다. 누가 어떤 속도로 보든 답이 같아요.</li>
     <li><b>업무에서는</b>: GPS 시계 보정, 입자 실험 데이터 분석, 조직도처럼 갈래가 많은 데이터를 담는 AI 기법에 쓰입니다.</li></ol>
-    <p style="margin:8px 0 0">상대성 이론을 몰라도 됩니다. 그림은 시간(세로)과 공간 한 칸(가로)만 씁니다.</p>
+    <p style="margin:8px 0 0">상대성 이론을 몰라도 됩니다. 그림은 시간(세로)과 공간 한 축(가로)만 씁니다.</p>
     <details class="fold" style="margin:8px 0 0"><summary>이 페이지에 나오는 기호 풀이</summary>
       <div class="gloss" style="margin-top:8px">
         <div><b>t</b> 시각(언제). 그림의 세로축.</div>
-        <div><b>x</b> 자리(어디). 그림의 가로축. 원래는 x·y·z 세 칸인데 그림에서는 한 칸만 남깁니다.</div>
+        <div><b>x</b> 자리(어디). 그림의 가로축. 원래는 x·y·z 세 축인데 그림에서는 한 축만 남깁니다.</div>
         <div><b>c</b> 빛의 속도. 이 페이지에서는 c = 1로 둡니다(시간을 "빛이 간 거리"로 잼).</div>
         <div><b>ds²</b> "디에스 제곱". 두 사건 사이의 시공간 거리². 부호가 있는 값입니다.</div>
-        <div><b>Δ</b> "델타". 차이. Δt는 시각 차, Δx는 자리 차.</div>
+        <div><b>시간 차 · 거리 차</b> 두 사건의 시각 차이와 자리 차이. 원자료에서는 Δt, Δx("델타 티", "델타 엑스")로 적습니다.</div>
         <div><b>t′</b> "티 프라임". 움직이는 관찰자가 적은 시각(′ 표시는 "다른 사람이 적은 값").</div>
         <div><b>v</b> 관찰자의 속도(빛의 속도에 대한 비율, −1과 1 사이).</div>
         <div><b>γ</b> 감마. 1 ÷ √(1 − v²). v = 0.6이면 1.25.</div>
@@ -92,7 +95,7 @@
 <section class="sec" id="bigpic" aria-labelledby="h-big"><div class="wrap">
   <h2 id="h-big">큰 그림 — 규칙 하나, 계산 하나, 판정 하나</h2>
   <div class="steps four">
-    <div class="step"><b>① 규칙</b>빛보다 빠른 소식은 없다. 빛은 시간 1 동안 1칸 갑니다(이 페이지의 단위).</div>
+    <div class="step"><b>① 규칙</b>빛보다 빠른 소식은 없다. 빛은 시간 1 동안 거리 1을 갑니다(이 페이지의 단위).</div>
     <div class="step"><b>② 계산</b>시간 차를 제곱해서 빼고, 거리 차를 제곱해서 더합니다. 빛이 간 길은 정확히 0이 나와요.</div>
     <div class="step"><b>③ 판정</b>음수 = 빛보다 느려도 닿음, 0 = 빛으로 딱, 양수 = 빛도 못 닿음.</div>
     <div class="step"><b>④ 쓰임</b>"이 일이 저 일의 원인일 수 있나?"를 누가 보든 같은 답으로 가릅니다.</div>
@@ -108,25 +111,26 @@
 <section class="sec" id="r1" aria-labelledby="h-r1"><div class="wrap">
   <h2 id="h-r1"><span class="door">1</span>언제·어디 = 점 하나 <span class="sub">원자료: 머리글·큰 원뿔의 축</span></h2>
   <div class="tags"><span class="tag">방법: 시각과 자리를 한 점으로</span><span class="tag">일상: 택배 조회의 "언제·어디" 한 줄</span><span class="tag">원자료: Minkowski Space (@askwhyvalley)</span></div>
+  <!--@@SCENE:scene_m1_r1|시아가 격자판 위의 빛나는 점을 끌고, 옆에 택배 조회표가 떠 있는 장면 (픽셀 그림)@@-->
   <div class="wm">
     <div class="why"><h4>왜 이 방법을 쓰나</h4><ol>
       <li><b>문제</b>: "번개가 쳤다"는 일은 어디서뿐 아니라 언제도 함께 말해야 합니다.</li>
       <li><b>앞 방의 한계</b>: 유클리드 방의 점에는 자리만 있고 "언제"가 없어요.</li>
-      <li><b>해법</b>: 시각 칸 하나를 더해, 언제·어디를 점 하나(<b>사건</b>)로 적습니다.</li></ol>
+      <li><b>해법</b>: 시각 축 하나를 더해, 언제·어디를 점 하나(<b>사건</b>)로 적습니다.</li></ol>
       <div class="easy"><b>쉽게 말하면</b> 택배 조회 화면의 한 줄 "11/20 09:12 · 대전 허브"가 점 하나.</div></div>
     <div class="am"><h4><img data-mood="asst_shock" alt="" aria-hidden="true">수학 수식을 어려워하는 조수가 대신 물어봅니다</h4>
       <p class="aq">"시간축을 왜 세로로 세워요?"</p>
       <span class="lbl">학교 수학으로 보면</span>좌표평면에 점 찍기와 같습니다. 가로가 자리 x, 세로가 시각 t예요.
       <table><thead><tr><th>식 조각</th><th>뜻</th></tr></thead><tbody>
         <tr><td>(t, x)</td><td>사건 하나 — 시각 t, 자리 x</td></tr>
-        <tr><td>ct</td><td>시각 × 빛의 속도 = "빛이 그동안 간 거리". c = 1이면 그냥 t</td></tr></tbody></table>
+        <tr><td>세로축 눈금 1</td><td>빛이 거리 1을 가는 동안의 시간. 그래서 빛은 늘 45° 대각선으로 갑니다</td></tr></tbody></table>
       <span class="lbl">숫자로 한 번 해 보기</span>
       <div class="try">사건 O = (0, 0): 지금 여기 · 사건 A = (5, 3): 5만큼 뒤, 3만큼 떨어진 곳</div>
       <div class="ac"><img data-mood="asst_smile" alt="" aria-hidden="true"><p>위로 갈수록 나중, 아래는 과거. 세로가 시간표네요.</p></div></div>
   </div>
   <div class="pair">
     <div><div class="tl">일상으로 치면</div>택배 조회는 "언제·어디" 두 숫자를 한 줄에 적습니다. 그 줄을 좌표평면에 찍으면 택배의 하루가 점들의 줄이 돼요.</div>
-    <div><div class="tr">AI·데이터에서는</div>시계열 데이터의 한 기록도 (시각, 값) 한 점입니다. 센서·주가·위치 기록이 모두 "언제" 칸을 가진 점들이에요.</div>
+    <div><div class="tr">AI·데이터에서는</div>시계열 데이터의 한 기록도 (시각, 값) 한 점입니다. 센서·주가·위치 기록이 모두 "언제" 항목을 가진 점들이에요.</div>
   </div>
   <div data-dlg="r1"></div>
   <div class="panel">
@@ -142,21 +146,22 @@
 <!-- 2번 방 -->
 <section class="sec" id="r2" aria-labelledby="h-r2"><div class="wrap">
   <h2 id="h-r2"><span class="door">2</span>마이너스 하나 피타고라스 <span class="sub">원자료: Spacetime Interval 상자</span></h2>
-  <div class="tags"><span class="tag">방법: 시간 칸만 빼고 나머지 더하기</span><span class="tag">일상: 기차 안과 승강장의 두 관찰자</span><span class="tag">원자료: ds² = −c²dt² + dx² + dy² + dz²</span></div>
+  <div class="tags"><span class="tag">방법: 시간 항목만 빼고 나머지 더하기</span><span class="tag">일상: 기차 안과 승강장의 두 관찰자</span><span class="tag">원자료: Spacetime Interval 상자</span></div>
+  <!--@@SCENE:scene_m1_r2|파란 시간 블록과 빨강·노랑·초록 공간 블록이 올라간 저울을 모아가 살피는 장면 (픽셀 그림)@@-->
   <div class="wm">
     <div class="why"><h4>왜 이 방법을 쓰나</h4><ol>
       <li><b>문제</b>: 두 사건이 "얼마나 떨어졌나"를 숫자 하나로 재고 싶습니다.</li>
       <li><b>앞 방의 한계</b>: 유클리드처럼 시간도 제곱해서 더하면, 빛이 간 길도 큰 값이 나옵니다. 빛이 "닿았다"는 사실이 숫자에 안 보여요.</li>
-      <li><b>해법</b>: 시간 칸만 <b>빼면</b> 빛이 간 길은 정확히 0이 됩니다. 덤으로, 누가 재도 같은 값이 나와요. 이것이 <b>시공간 거리²</b>입니다.</li></ol>
+      <li><b>해법</b>: 시간 항목만 <b>빼면</b> 빛이 간 길은 정확히 0이 됩니다. 덤으로, 누가 재도 같은 값이 나와요. 이것이 <b>시공간 거리²</b>입니다.</li></ol>
       <div class="easy"><b>쉽게 말하면</b> 빛이 간 길을 0으로 맞춘 피타고라스.</div></div>
     <div class="am"><h4><img data-mood="asst_shock" alt="" aria-hidden="true">수학 수식을 어려워하는 조수가 대신 물어봅니다</h4>
       <p class="aq">"왜 하필 시간만 마이너스예요?"</p>
-      <p style="margin:0 0 8px">빛 하나로 확인해 봐요. 빛은 시간 4 동안 4칸 갑니다. 그 도착점이 (4, 4)예요. 더하면 4² + 4² = 32, 빼면 −4² + 4² = <b>0</b>. 빛이 간 길이 0으로 딱 떨어지는 쪽이 이 복도의 자입니다.</p>
+      <p style="margin:0 0 8px">빛 하나로 확인해 봐요. 빛은 시간 4 동안 거리 4를 갑니다. 그 도착점이 (4, 4)예요. 더하면 4² + 4² = 32, 빼면 −4² + 4² = <b>0</b>. 빛이 간 길이 0으로 딱 떨어지는 쪽이 이 복도의 자입니다.</p>
       <span class="lbl">학교 수학으로 보면</span>피타고라스 정리(빗변² = 가로² + 세로²)에서 한 항의 부호만 바꾼 식입니다.
-      <table><thead><tr><th>식 조각</th><th>뜻</th></tr></thead><tbody>
-        <tr><td>−dt²</td><td>시간 차의 제곱 — 이 칸만 뺀다 (원자료 파란 칸)</td></tr>
-        <tr><td>+dx² + dy² + dz²</td><td>자리 차의 제곱 — 더한다 (빨강·노랑·초록 칸)</td></tr>
-        <tr><td>ds²</td><td>시공간 거리². 관찰자를 바꿔도 그대로</td></tr></tbody></table>
+      <table><thead><tr><th>계산 순서</th><th>할 일</th></tr></thead><tbody>
+        <tr><td>거리 차의 제곱</td><td>더한다 (원자료의 빨강·노랑·초록 부분)</td></tr>
+        <tr><td>시간 차의 제곱</td><td><b>뺀다</b> (원자료의 파란 부분)</td></tr>
+        <tr><td>결과</td><td>시공간 거리². 누가 재도 같은 값</td></tr></tbody></table>
       <span class="lbl">숫자로 한 번 해 보기</span>
       <div class="try">O → A(5, 3): −5² + 3² = −25 + 9 = <b>−16</b><br>모두 더하면 25 + 9 = 34 — 그런데 속도 0.6인 관찰자는 A를 (4, 0)으로 적습니다(계산은 4번 방). 그 사람이 모두 더하면 4² + 0² = 16, 빼면 −4² + 0² = <b>−16</b>.</div>
       <div class="ac"><img data-mood="asst_smile" alt="" aria-hidden="true"><p>빼면 세 관찰자 모두 −16. 그래서 빼는 거군요!</p></div></div>
@@ -167,14 +172,15 @@
   </div>
   <div data-dlg="r2"></div>
   <div class="panel">
-    <div class="ptitle">시간 칸 부호를 바꿔 보기 — 세 관찰자의 값이 흔들리나, 그대로인가</div>
+    <div class="ptitle">시간 항목 부호를 바꿔 보기 — 세 관찰자의 값이 흔들리나, 그대로인가</div>
     <div class="cwrap"><canvas id="cv2" aria-label="속도가 다른 세 관찰자가 잰 사건 A까지의 값 막대"></canvas></div>
-    <div class="ctrl"><div class="group"><span class="glabel">시간 칸</span><button class="bt" type="button" id="b2p" aria-pressed="true">+ 더하기 (유클리드처럼)</button><button class="bt" type="button" id="b2m" aria-pressed="false">− 빼기 (민코프스키)</button></div></div>
+    <div class="ctrl"><div class="group"><span class="glabel">시간 차의 제곱을</span><button class="bt" type="button" id="b2p" aria-pressed="true">+ 더하기 (유클리드처럼)</button><button class="bt" type="button" id="b2m" aria-pressed="false">− 빼기 (민코프스키)</button></div></div>
     <div class="tblwrap"><table class="cmp"><thead><tr><th>관찰자 속도 v</th><th>그 사람이 적은 A (t, x)</th><th>계산</th><th>값</th></tr></thead><tbody id="t2"></tbody></table></div>
     <div class="insight" id="i2" aria-live="polite"></div>
   </div>
+  <details class="fold"><summary>원자료의 식으로 보면 (몰라도 됩니다)</summary><p>원자료는 ds² = −c²dt² + dx² + dy² + dz²로 적습니다. "디에스 제곱"은 시공간 거리², dt·dx는 시간 차·거리 차, c는 빛의 속도(이 페이지에서는 1)입니다. 위의 "시간 차의 제곱은 빼고, 거리 차의 제곱은 더한다"와 같은 말이에요.</p></details>
   <details class="fold"><summary>파이썬 코드로 보면 (몰라도 됩니다)</summary>
-    <pre>ds2 = -dt**2 + dx**2 + dy**2 + dz**2   # 시간 칸만 빼기</pre></details>
+    <pre>ds2 = -dt**2 + dx**2 + dy**2 + dz**2   # 시간 항목만 빼기</pre></details>
   <div class="lim"><b>이 방의 한계</b> 값은 구했는데, 음수(−16)는 대체 무슨 뜻일까요? 0이나 양수가 나오는 곳도 있을까요? → 3번 방.</div>
   <div class="quiz" data-quiz="r2"></div>
 </div></section>
@@ -182,7 +188,8 @@
 <!-- 3번 방 -->
 <section class="sec" id="r3" aria-labelledby="h-r3"><div class="wrap">
   <h2 id="h-r3"><span class="door">3</span>빛원뿔과 세 구역 <span class="sub">원자료: 큰 원뿔 (FUTURE · PAST · Light-like · Space-like)</span></h2>
-  <div class="tags"><span class="tag">방법: 거리²의 부호로 구역 나누기</span><span class="tag">일상: 번개 보고 천둥까지 초 세기</span><span class="tag">원자료: t² &gt; x² · t² = x² · t² &lt; x²</span></div>
+  <div class="tags"><span class="tag">방법: 거리²의 부호로 구역 나누기</span><span class="tag">일상: 번개 보고 천둥까지 초 세기</span><span class="tag">원자료: 큰 원뿔 그림</span></div>
+  <!--@@SCENE:scene_m1_r3|바닥의 빛원뿔 테두리에 선 시아와 원뿔 밖의 보라색 점, 멀리 번개와 천둥 구름 (픽셀 그림)@@-->
   <div class="wm">
     <div class="why"><h4>왜 이 방법을 쓰나</h4><ol>
       <li><b>문제</b>: 거리²가 음수인 곳, 0인 곳, 양수인 곳이 따로 있습니다.</li>
@@ -191,17 +198,17 @@
       <div class="easy"><b>쉽게 말하면</b> 원뿔 안쪽은 "빛보다 느리게 가도 닿는 곳", 바깥은 "빛으로도 못 닿는 곳".</div></div>
     <div class="am"><h4><img data-mood="asst_shock" alt="" aria-hidden="true">수학 수식을 어려워하는 조수가 대신 물어봅니다</h4>
       <p class="aq">"거리가 0인데 두 점이 다를 수 있어요?"</p>
-      <span class="lbl">학교 수학으로 보면</span>부등식의 영역입니다. t² &gt; x²는 |t| &gt; |x|, 즉 두 대각선 위·아래 영역이에요.
-      <table><thead><tr><th>구역</th><th>조건 → 거리²</th></tr></thead><tbody>
-        <tr><td>① 시간 쪽</td><td>t² &gt; x² → 음수</td></tr>
-        <tr><td>② 빛 테두리</td><td>t² = x² → 0</td></tr>
-        <tr><td>③ 공간 쪽</td><td>t² &lt; x² → 양수</td></tr></tbody></table>
+      <span class="lbl">학교 수학으로 보면</span>부등식의 영역입니다. 시간 차와 거리 차 가운데 어느 쪽이 큰지만 보면 돼요.
+      <table><thead><tr><th>구역</th><th>비교 → 거리²</th></tr></thead><tbody>
+        <tr><td>① 시간 쪽</td><td>시간 차가 더 큼 → 음수</td></tr>
+        <tr><td>② 빛 테두리</td><td>둘이 같음 → 0</td></tr>
+        <tr><td>③ 공간 쪽</td><td>거리 차가 더 큼 → 양수</td></tr></tbody></table>
       <p style="margin:4px 0 8px;font-size:14px">시간 쪽의 위는 미래, 아래는 과거입니다.</p>
       <span class="lbl">숫자로 한 번 해 보기</span>
       <div class="try">(5, 3): −16 시간 쪽 · (3, 5): +16 공간 쪽 · (4, 4): <b>0</b> 빛 테두리</div>
       <div class="ac"><img data-mood="asst_smile" alt="" aria-hidden="true"><p>(4, 4)는 빛이 딱 닿는 자리. 0이어도 서로 다른 사건이에요!</p></div></div>
   </div>
-  <p class="muted" style="font-size:14px">원자료와 다르게 쓴 곳 ① 원자료의 ct² &gt; x²는 (ct)² &gt; x²의 뜻입니다. 이 페이지에서는 c = 1로 두고 t² &gt; x²로 씁니다. ② 원자료의 식은 시간 칸을 빼는 약속이라, 시간 쪽에서 거리²가 음수입니다. 원뿔 그림의 t² &gt; x²와 같은 말이에요(반대로 공간 칸을 빼는 교과서도 있습니다).</p>
+  <details class="fold"><summary>원자료와 다르게 쓴 곳</summary><p>① 원자료의 ct² &gt; x²는 (ct)² &gt; x²의 뜻입니다. 이 페이지에서는 c = 1로 두고 "시간 차가 거리 차보다 크다"로 씁니다. ② 원자료의 식은 시간 쪽을 빼는 약속이라, 시간 쪽 구역에서 거리²가 음수입니다(반대로 공간 쪽을 빼는 교과서도 있습니다).</p></details>
   <div class="pair">
     <div><div class="tl">일상으로 치면</div>번개가 번쩍하면 빛은 거의 바로 닿고, 소리는 늦게 닿습니다. 빛보다 빨리 닿는 소식은 없으니, 빛이 닿기 전의 먼 곳은 아직 번개를 "알 수 없는" 곳이에요.</div>
     <div><div class="tr">AI·데이터에서는</div>빛원뿔은 "이 일이 영향을 줄 수 있는 범위"입니다. 데이터에서 원인과 결과를 따질 때도 먼저 "영향이 닿을 수 있었나"를 묻는 것과 같은 생각입니다(비유입니다).</div>
@@ -211,7 +218,7 @@
     <div class="ptitle">사건 B를 끌어 보기 — 어느 구역인가</div>
     <div class="cwrap sq"><canvas id="cv3" aria-label="원점의 빛원뿔과 끌 수 있는 사건 B"></canvas></div>
     <div class="ctrl"><div class="group"><button class="bt" type="button" data-b3="5,3">(5, 3)</button><button class="bt" type="button" data-b3="3,5">(3, 5)</button><button class="bt" type="button" data-b3="4,4">(4, 4)</button><button class="bt" type="button" data-b3="-4,1">(−4, 1)</button></div></div>
-    <div class="minis"><div class="mini m"><span>B (t, x)</span><b id="m3a">—</b></div><div class="mini r"><span>−t² + x²</span><b id="m3b">—</b></div><div class="mini g"><span>구역</span><b id="m3c" style="font-size:16px">—</b></div><div class="mini a"><span>O에서 닿나?</span><b id="m3d" style="font-size:16px">—</b></div></div>
+    <div class="minis"><div class="mini m"><span>B (t, x)</span><b id="m3a">—</b></div><div class="mini r"><span>시공간 거리²</span><b id="m3b">—</b></div><div class="mini g"><span>구역</span><b id="m3c" style="font-size:16px">—</b></div><div class="mini a"><span>O에서 닿나?</span><b id="m3d" style="font-size:16px">—</b></div></div>
     <div class="insight" id="i3" aria-live="polite"></div>
   </div>
   <div class="lim"><b>이 방의 한계</b> 이 구역은 "멈춰 있는 관찰자"의 그림입니다. 다른 속도로 움직이는 사람에게도 같은 구역일까요? → 4번 방.</div>
@@ -229,6 +236,7 @@
 <section class="sec" id="r4" aria-labelledby="h-r4"><div class="wrap">
   <h2 id="h-r4"><span class="door">4</span>관찰자를 바꿔도 그대로 — 원 대신 쌍곡선<span class="more">더 알아보기</span> <span class="sub">원자료 머리글 "invariant" + 이 페이지에서 더한 실험</span></h2>
   <div class="tags"><span class="tag">방법: 관찰자 바꾸기</span><span class="tag">일상: 기차 안과 승강장에서 본 같은 공</span><span class="tag">학교: 기하 이차곡선 · 물리학Ⅰ 특수 상대성</span></div>
+  <!--@@SCENE:scene_m1_r4|원 위를 도는 점과 쌍곡선 위를 미끄러지는 점, 지나가는 기차 안의 모아 (픽셀 그림)@@-->
   <div class="wm">
     <div class="why"><h4>왜 이 방법을 쓰나</h4><ol>
       <li><b>문제</b>: 움직이는 관찰자는 사건의 시각·자리를 다르게 적습니다.</li>
@@ -237,7 +245,7 @@
       <div class="easy"><b>쉽게 말하면</b> 유클리드 방에서 돌리면 원 위를 돌고, 시공간에서 관찰자를 바꾸면 쌍곡선 위를 미끄러진다.</div></div>
     <div class="am"><h4><img data-mood="asst_shock" alt="" aria-hidden="true">수학 수식을 어려워하는 조수가 대신 물어봅니다</h4>
       <p class="aq">"원 위를 도는 거랑 뭐가 달라요?"</p>
-      <span class="lbl">학교 수학으로 보면</span>원은 x² + y² = 일정, 이 곡선은 −t² + x² = 일정입니다. 원은 "중심에서 거리가 같은 점들", 이 곡선은 "시공간 거리²가 같은 점들"이에요.
+      <span class="lbl">학교 수학으로 보면</span>원은 "중심에서 거리가 같은 점들"이고, 이 곡선(쌍곡선)은 "시공간 거리²가 같은 점들"입니다. 더하기가 빼기로 바뀌면 원이 쌍곡선이 돼요.
       <table><thead><tr><th>관찰자 속도</th><th>그 사람이 적은 A</th><th>거리²</th></tr></thead><tbody>
         <tr><td>0 (멈춤)</td><td>(5, 3)</td><td>−16</td></tr>
         <tr><td>0.6</td><td>(4, 0)</td><td>−16</td></tr>
@@ -248,7 +256,7 @@
   </div>
   <div class="pair">
     <div><div class="tl">일상으로 치면</div>속도 0.6으로 A를 향해 가는 사람에게 A는 "같은 자리에서 시간 4가 흐른 일"입니다. 멈춘 사람의 시계는 5인데 따라간 사람의 시계는 4 — 교과서의 <b>시간 팽창</b>이 이 그림이에요. GPS 위성 시계도 이 효과(와 중력 효과)를 날마다 보정합니다.</div>
-    <div><div class="tr">AI·데이터에서는</div>이 쌍곡선(을 여러 칸으로 늘린 면)은 AI에서 <b>나무 모양 데이터</b>(조직도, 분류 체계)를 담는 공간으로 쓰입니다. 7번 방과 정리에서 다시 만나요.</div>
+    <div><div class="tr">AI·데이터에서는</div>이 쌍곡선(을 여러 축으로 늘린 면)은 AI에서 <b>나무 모양 데이터</b>(조직도, 분류 체계)를 담는 공간으로 쓰입니다. 7번 방과 정리에서 다시 만나요.</div>
   </div>
   <div data-dlg="r4"></div>
   <div class="panel">
@@ -272,11 +280,12 @@
 <section class="sec" id="r5" aria-labelledby="h-r5"><div class="wrap">
   <h2 id="h-r5"><span class="door">5</span>사건마다 원뿔 하나 — 원인과 결과<span class="more">더 알아보기</span> <span class="sub">원자료: Cone of Event 2 · 3</span></h2>
   <div class="tags"><span class="tag">방법: 부호 + 시간 순서로 판정</span><span class="tag">일상: 서울과 부산에서 동시에 켠 불</span><span class="tag">원자료: 사건마다 자기 원뿔</span></div>
+  <!--@@SCENE:scene_m1_r5|멀리 떨어진 두 등불과 각자의 원뿔, 비스듬한 "지금" 선과 회중시계 두 개를 든 모아 (픽셀 그림)@@-->
   <div class="wm">
     <div class="why"><h4>왜 이 방법을 쓰나</h4><ol>
       <li><b>문제</b>: "A가 B를 일으켰다"고 말하려면 A가 먼저여야 합니다.</li>
       <li><b>앞 방의 한계</b>: 관찰자를 바꾸면 시각 숫자가 바뀌니, 순서도 뒤집힐 수 있어요.</li>
-      <li><b>해법</b>: 시간 쪽 사건은 누가 봐도 순서가 같고, 공간 쪽 사건은 순서가 뒤집힙니다. 그래서 판정 규칙은 ① 거리² ≤ 0 ② B가 나중(Δt &gt; 0).</li></ol>
+      <li><b>해법</b>: 시간 쪽 사건은 누가 봐도 순서가 같고, 공간 쪽 사건은 순서가 뒤집힙니다. 그래서 판정 규칙은 ① 시공간 거리²가 0 이하 ② B가 나중.</li></ol>
       <div class="easy"><b>쉽게 말하면</b> 원인은 결과의 원뿔 아래쪽(과거 원뿔) 안이나 테두리에 있어야 한다.</div></div>
     <div class="am"><h4><img data-mood="asst_shock" alt="" aria-hidden="true">수학 수식을 어려워하는 조수가 대신 물어봅니다</h4>
       <p class="aq">"순서가 뒤집히면 왜 원인이 될 수 없어요?"</p>
@@ -309,6 +318,7 @@
 <section class="sec" id="r6" aria-labelledby="h-r6"><div class="wrap">
   <h2 id="h-r6"><span class="door">6</span>되돌아오는 길은 없다<span class="more">더 알아보기</span> <span class="sub">원자료: Loop 그림 바로잡기</span></h2>
   <div class="tags"><span class="tag">방법: 길의 마디마다 원뿔 안인지 확인</span><span class="tag">일상: 지나간 택배를 다시 받을 수는 없다</span><span class="tag">원자료: t₁ → t₂ → t₁ 고리</span></div>
+  <!--@@SCENE:scene_m1_r6|과거로 되돌아가려던 점선 고리가 빨간 조각으로 부서지고 초파리 연구원이 돋보기로 살피는 장면 (픽셀 그림)@@-->
   <div class="wm">
     <div class="why"><h4>왜 이 방법을 쓰나</h4><ol>
       <li><b>문제</b>: 원자료 오른쪽 위에는 t₁에서 t₂로 갔다가 다시 t₁로 돌아오는 점선 고리가 있습니다.</li>
@@ -317,11 +327,11 @@
       <div class="easy"><b>쉽게 말하면</b> 평평한 시공간에서는 시계가 거꾸로 가는 길이 없다.</div></div>
     <div class="am"><h4><img data-mood="asst_shock" alt="" aria-hidden="true">수학 수식을 어려워하는 조수가 대신 물어봅니다</h4>
       <p class="aq">"원자료 그림이 틀린 거예요?"</p>
-      <span class="lbl">학교 수학으로 보면</span>마디마다 기울기를 봅니다. 시간 증가 Δt &gt; 0이고 |Δx| ≤ Δt면 통과입니다.
+      <span class="lbl">학교 수학으로 보면</span>마디마다 기울기를 봅니다. 시간이 늘고, 옆으로 간 거리가 늘어난 시간보다 크지 않으면 통과예요.
       <table><thead><tr><th>마디의 모양</th><th>뜻</th></tr></thead><tbody>
-        <tr><td>Δt &gt; 0, |Δx| ≤ Δt</td><td>통과 — 빛보다 느리게, 미래로</td></tr>
-        <tr><td>|Δx| &gt; |Δt|</td><td>✗ 빛보다 빠름</td></tr>
-        <tr><td>Δt &lt; 0</td><td>✗ 과거로 감</td></tr></tbody></table>
+        <tr><td>위로 가고, 기울기가 45°보다 가파름</td><td>통과 — 빛보다 느리게, 미래로</td></tr>
+        <tr><td>45°보다 눕혀짐</td><td>✗ 빛보다 빠름</td></tr>
+        <tr><td>아래로 감</td><td>✗ 과거로 감</td></tr></tbody></table>
       <span class="lbl">숫자로 한 번 해 보기</span>
       <div class="try">시간 쪽 A(5, 3)은 v = −0.99부터 0.99까지 어느 관찰자에게도 t′ &gt; 0 → 원뿔 안 길은 누구에게나 미래로만 갑니다.</div>
       <div class="ac"><img data-mood="asst_smile" alt="" aria-hidden="true"><p>평평한 시공간에선 불가능한 길이라는 반례로 쓰면 되겠어요.</p></div></div>
@@ -347,30 +357,31 @@
 <section class="sec" id="r7" aria-labelledby="h-r7"><div class="wrap">
   <h2 id="h-r7"><span class="door">7</span>부호표 한 장<span class="more">더 알아보기</span> <span class="sub">원자료: Minkowski Metric 상자</span></h2>
   <div class="tags"><span class="tag">방법: 대각선 부호표로 식 줄이기</span><span class="tag">일상: 점수표의 감점 항목 하나</span><span class="tag">학교: 공통수학1 행렬</span></div>
+  <!--@@SCENE:scene_m1_r7|바닥의 4×4 타일판에서 첫 대각선 타일만 빨갛게 빛나고 박사가 지시봉으로 가리키는 장면 (픽셀 그림)@@-->
   <div class="wm">
     <div class="why"><h4>왜 이 방법을 쓰나</h4><ol>
-      <li><b>문제</b>: 칸이 넷(시간 1 + 공간 3)이면 식이 길어지고, 칸이 더 늘면 더 길어집니다.</li>
+      <li><b>문제</b>: 축이 넷(시간 1 + 공간 3)이면 식이 길어지고, 축이 더 늘면 더 길어집니다.</li>
       <li><b>앞 방의 한계</b>: 매번 "시간만 빼고 나머지 더하기"를 말로 적기 번거로워요.</li>
-      <li><b>해법</b>: 칸마다 더할지 뺄지를 <b>대각선 부호표 η</b>에 적어 둡니다. 유클리드는 모두 +1, 민코프스키는 첫 칸만 −1.</li></ol>
+      <li><b>해법</b>: 항목마다 더할지 뺄지를 <b>대각선 부호표 η</b>에 적어 둡니다. 유클리드는 모두 +1, 민코프스키는 첫 항목만 −1.</li></ol>
       <div class="easy"><b>쉽게 말하면</b> 감점 항목이 하나 있는 점수표.</div></div>
     <div class="am"><h4><img data-mood="asst_shock" alt="" aria-hidden="true">수학 수식을 어려워하는 조수가 대신 물어봅니다</h4>
       <p class="aq">"원자료의 η, μ, ν는 다 뭐예요?"</p>
       <span class="lbl">학교 수학으로 보면</span>행렬의 성분입니다. η는 대각선에만 숫자가 있는 4×4 행렬이에요.
-      <table><thead><tr><th>칸</th><th>유클리드 표</th><th>민코프스키 표</th></tr></thead><tbody>
+      <table><thead><tr><th>항목</th><th>유클리드 표</th><th>민코프스키 표</th></tr></thead><tbody>
         <tr><td>시간</td><td>+1 (더하기)</td><td><b>−1 (빼기)</b></td></tr>
         <tr><td>x · y · z</td><td>+1</td><td>+1</td></tr></tbody></table>
       <span class="lbl">숫자로 한 번 해 보기</span>
-      <div class="try">(Δt, Δx, Δy, Δz) = (5, 3, 0, 0) · 부호표 (1, 1, 1, 1): 25 + 9 = 34 · 부호표 (−1, 1, 1, 1): −25 + 9 = <b>−16</b></div>
-      <div class="ac"><img data-mood="asst_smile" alt="" aria-hidden="true"><p>η는 이 부호표의 이름, μ·ν는 칸 번호였어요. 표 한 장이면 끝!</p></div></div>
+      <div class="try">시간 차 5, 거리 차 3 · 모두 더하는 표: 25 + 9 = 34 · 시간만 빼는 표: −25 + 9 = <b>−16</b></div>
+      <div class="ac"><img data-mood="asst_smile" alt="" aria-hidden="true"><p>η는 이 부호표의 이름, μ·ν는 항목 번호였어요. 표 한 장이면 끝!</p></div></div>
   </div>
-  <details class="fold"><summary>원자료의 식 ds² = η_μν dx^μ dx^ν 읽는 법</summary><p>η(에타)는 부호표, μ·ν(뮤·뉴)는 칸 번호(0 = 시간, 1·2·3 = 공간)입니다. 같은 글자가 위아래에 있으면 칸마다 곱해서 모두 더하라는 약속(아인슈타인 합)이에요. 풀어 쓰면 −dt² + dx² + dy² + dz²와 같습니다.</p></details>
+  <details class="fold"><summary>원자료의 식 ds² = η_μν dx^μ dx^ν 읽는 법</summary><p>η(에타)는 부호표, μ·ν(뮤·뉴)는 항목 번호(0 = 시간, 1·2·3 = 공간)입니다. 같은 글자가 위아래에 있으면 항목마다 곱해서 모두 더하라는 약속(아인슈타인 합)이에요. 풀어 쓰면 −dt² + dx² + dy² + dz²와 같습니다.</p></details>
   <div class="pair">
     <div><div class="tl">일상으로 치면</div>점수표에서 "지각"만 감점, 나머지는 가점이면 총점 계산법을 표 한 줄로 적어 둘 수 있습니다. 부호표가 그 한 줄이에요.</div>
-    <div><div class="tr">AI·데이터에서는</div>이 부호표로 재는 쌍곡면 위에 데이터를 놓는 방법을 <b>로렌츠 모형 임베딩</b>이라 합니다. 조직도·언어 계통처럼 갈래가 빠르게 늘어나는 나무 모양 데이터를 적은 칸에 담는 데 쓰였습니다(Nickel &amp; Kiela, 2018).</div>
+    <div><div class="tr">AI·데이터에서는</div>이 부호표로 재는 쌍곡면 위에 데이터를 놓는 방법을 <b>로렌츠 모형 임베딩</b>이라 합니다. 조직도·언어 계통처럼 갈래가 빠르게 늘어나는 나무 모양 데이터를 적은 축에 담는 데 쓰였습니다(Nickel &amp; Kiela, 2018).</div>
   </div>
   <div data-dlg="r7"></div>
   <div class="panel">
-    <div class="ptitle">대각선 칸을 눌러 부호 바꾸기 — 어느 방이 되나</div>
+    <div class="ptitle">대각선 항목을 눌러 부호 바꾸기 — 어느 방이 되나</div>
     <div class="mx" id="mx7" role="group" aria-label="4×4 부호표"></div>
     <div class="ctrl"><div class="group"><button class="bt" type="button" id="b7e">유클리드 표 (모두 +1)</button><button class="bt" type="button" id="b7m">민코프스키 표 (시간만 −1)</button></div></div>
     <div class="eq" id="eq7"></div>
@@ -393,7 +404,7 @@
   <div class="quiz" data-quiz="aic"></div>
   <div data-dlg="aic"></div>
   <div class="pair">
-    <div><div class="tl">확인 질문 세 개</div>① 시간 칸을 뺐나? (2번 방) ② 부호가 음수·0·양수 중 무엇인가? (3번 방) ③ 원인이라면 규칙 두 줄을 다 통과했나? (5번 방)</div>
+    <div><div class="tl">확인 질문 세 개</div>① 시간 항목을 뺐나? (2번 방) ② 부호가 음수·0·양수 중 무엇인가? (3번 방) ③ 원인이라면 규칙 두 줄을 다 통과했나? (5번 방)</div>
     <div><div class="tr">이 숫자가 바뀌면</div>A의 자리가 3에서 5로 커지면 거리²는 −16에서 0이 되고, 6이면 +11이 됩니다. 자리 하나가 바뀌었을 뿐인데 "원인 가능"이 "불가"로 뒤집혀요. 결론이 어느 숫자에 민감한지 보는 것도 판단의 일부입니다.</div>
   </div>
 </div></section>
@@ -401,10 +412,11 @@
 <!-- 대결 -->
 <section class="sec" id="duel" aria-labelledby="h-duel"><div class="wrap">
   <h2 id="h-duel"><span class="door e">VS</span>대결 — 원인 탐정</h2>
-  <p class="lead">사건 카드 여섯 장. 카드마다 사건 A에서 B까지의 시간 차 Δt와 자리 차 Δx가 적혀 있습니다. "A가 B의 원인일 수 있나?"를 판정하세요. <b>시아</b>는 원뿔 그림을 눈으로 보고, <b>모아</b>는 계산합니다. 심판은 조수 하루, 기준은 <b>여섯 장 중 맞힌 수</b>입니다.</p>
+  <!--@@SCENE:scene_m1_duel|가운데 하루가 깃발을 들고, 왼쪽 시아는 원뿔 그림을, 오른쪽 모아는 계산기를 보는 대결 장면 (픽셀 그림)@@-->
+  <p class="lead">사건 카드 여섯 장. 카드마다 사건 A에서 B까지의 시간 차와 거리 차가 적혀 있습니다. "A가 B의 원인일 수 있나?"를 판정하세요. <b>시아</b>는 원뿔 그림을 눈으로 보고, <b>모아</b>는 계산합니다. 심판은 조수 하루, 기준은 <b>여섯 장 중 맞힌 수</b>입니다.</p>
   <div class="three"><b>조수 하루의 판정 규칙 (칠판)</b><ol>
-    <li>시공간 거리² = −Δt² + Δx²가 <b>0 이하</b> (시간 쪽 또는 빛 테두리)</li>
-    <li><b>Δt &gt; 0</b> — B가 A보다 나중</li></ol>
+    <li>시공간 거리²(거리 차의 제곱 − 시간 차의 제곱)가 <b>0 이하</b> — 시간 쪽 또는 빛 테두리</li>
+    <li>시간 차가 <b>양수</b> — B가 A보다 나중</li></ol>
     <p style="margin:6px 0 0">둘 다 맞아야 "원인 가능". 하나라도 아니면 "불가".</p></div>
   <div class="cards6" id="cards6"></div>
   <div class="duel">
@@ -417,7 +429,7 @@
     <div class="ctrl"><div class="group"><span class="glabel">먼저 맞혀 보기</span><button class="bt" data-pred="sia" type="button" aria-pressed="false">시아가 이길 것 같다</button><button class="bt" data-pred="moa" type="button" aria-pressed="false">모아가 이길 것 같다</button></div>
       <div class="group"><button class="bt primary" data-go type="button">결과 보기</button><button class="bt" data-close type="button" hidden>다시 닫기</button></div></div>
     <div class="duel-res" hidden>
-      <div class="tblwrap"><table class="cmp"><thead><tr><th>카드</th><th>(Δt, Δx)</th><th>거리²</th><th>정답</th><th>시아(눈)</th><th>모아(계산)</th></tr></thead><tbody id="d-tbl"></tbody></table></div>
+      <div class="tblwrap"><table class="cmp"><thead><tr><th>카드</th><th>(시간 차, 거리 차)</th><th>거리²</th><th>정답</th><th>시아(눈)</th><th>모아(계산)</th></tr></thead><tbody id="d-tbl"></tbody></table></div>
       <div class="resbars"><div class="resbar"><span style="color:var(--c-sia)">시아 · 맞힌 수</span><div class="bar"><i id="d-bs" style="background:var(--c-sia)"></i></div><b id="d-vs">—</b></div>
         <div class="resbar"><span style="color:var(--c-moa)">모아 · 맞힌 수</span><div class="bar"><i id="d-bm" style="background:var(--c-moa)"></i></div><b id="d-vm">—</b></div></div>
       <div id="d-say"></div>
@@ -433,27 +445,28 @@
   <div class="roomstrip" aria-label="지나온 방"><a href="#r1"><b>1</b>사건</a><a href="#r2"><b>2</b>마이너스</a><a href="#r3"><b>3</b>빛원뿔</a><a href="#r4"><b>4</b>쌍곡선</a><a href="#r5"><b>5</b>원인</a><a href="#r6"><b>6</b>고리</a><a href="#r7"><b>7</b>부호표</a></div>
   <div class="tblwrap"><table class="cmp"><thead><tr><th>방</th><th>도구</th><th>답 한 줄</th><th>AI·데이터에서는</th></tr></thead><tbody>
     <tr><td>1</td><td>사건</td><td>언제·어디 = 점 하나 (t, x)</td><td>시계열 기록 한 점</td></tr>
-    <tr><td>2</td><td>마이너스 피타고라스</td><td>−Δt² + Δx² — 누가 재도 같은 값</td><td>바꿔 봐도 그대로인 특징</td></tr>
+    <tr><td>2</td><td>마이너스 피타고라스</td><td>거리 차의 제곱 − 시간 차의 제곱 — 누가 재도 같은 값</td><td>바꿔 봐도 그대로인 특징</td></tr>
     <tr><td>3</td><td>빛원뿔</td><td>음수 = 시간 쪽, 0 = 빛, 양수 = 공간 쪽</td><td>영향이 닿는 범위(비유)</td></tr>
     <tr><td>4</td><td>쌍곡선</td><td>관찰자를 바꾸면 사건은 쌍곡선 위를 미끄러진다</td><td>나무 모양 데이터를 담는 휜 방</td></tr>
-    <tr><td>5</td><td>원인 판정</td><td>① 거리² ≤ 0 ② Δt &gt; 0</td><td>원인은 결과보다 앞선다(비유)</td></tr>
+    <tr><td>5</td><td>원인 판정</td><td>① 거리²가 0 이하 ② B가 나중</td><td>원인은 결과보다 앞선다(비유)</td></tr>
     <tr><td>6</td><td>고리 바로잡기</td><td>평평한 시공간에는 되돌아오는 시간 길이 없다</td><td>미래 값을 몰래 보지 않기(비유)</td></tr>
     <tr><td>7</td><td>부호표 η</td><td>유클리드 = 모두 +1, 민코프스키 = 시간만 −1</td><td>로렌츠 모형 임베딩</td></tr>
   </tbody></table></div>
   <h3>비유의 한계</h3>
   <ul>
-    <li>그림은 공간을 한 칸(x)만 남겼습니다. 실제 시공간은 공간 세 칸이고, 원뿔은 세 칸 방향으로 퍼집니다.</li>
-    <li>"AI·데이터에서는" 칸의 인과 추론·시계열 예측 이야기는 같은 생각을 빌린 비유이고, 같은 수학이 아닙니다.</li>
+    <li>그림은 공간을 한 축(x)만 남겼습니다. 실제 시공간은 공간 축이 셋이고, 원뿔은 세 방향으로 퍼집니다.</li>
+    <li>"AI·데이터에서는" 상자의 인과 추론·시계열 예측 이야기는 같은 생각을 빌린 비유이고, 같은 수학이 아닙니다.</li>
     <li>중력이 있는 휜 시공간, GPS의 중력 효과는 이 페이지 범위 밖입니다.</li>
   </ul>
 </div></section>
 
 <section class="sec" id="outro" aria-labelledby="h-outro"><div class="wrap">
   <h2 id="h-outro">아웃트로 — 복도 끝의 휜 방</h2>
+  <!--@@SCENE:scene_m1_outro|기뻐 뛰는 모아, 아쉽지만 엄지를 든 시아, 복도 끝 휜 바닥의 문을 여는 박사 (픽셀 그림)@@-->
   <div data-dlg="outro"></div>
   <div class="pair">
-    <div><div class="tl">오늘 복도에서 깨진 규칙</div>앞 복도에서는 "길이²는 언제나 0 이상, 0은 원점뿐"이었습니다. 시간 칸 하나를 빼자 음수와 0이 생겼고, 그 부호가 원인과 결과를 가렸어요.</div>
-    <div><div class="tr">다음 복도 예고</div>4번 방의 쌍곡선을 여러 칸으로 늘린 면은, 갈래가 기하급수로 늘어나는 나무 모양 데이터를 담는 <b>쌍곡 공간</b>입니다. AI는 이 면 위에 조직도·분류 체계를 놓습니다. 다음 해설 후보로 준비 중이에요.</div>
+    <div><div class="tl">오늘 복도에서 깨진 규칙</div>앞 복도에서는 "길이²는 언제나 0 이상, 0은 원점뿐"이었습니다. 시간 항목 하나를 빼자 음수와 0이 생겼고, 그 부호가 원인과 결과를 가렸어요.</div>
+    <div><div class="tr">다음 복도 예고</div>4번 방의 쌍곡선을 여러 축으로 늘린 면은, 갈래가 기하급수로 늘어나는 나무 모양 데이터를 담는 <b>쌍곡 공간</b>입니다. AI는 이 면 위에 조직도·분류 체계를 놓습니다. 다음 해설 후보로 준비 중이에요.</div>
   </div>
   <div class="next"><a href="m0_orientation.html"><b>← 0편 가방 점검</b><br>자 · 끝없는 방의 규칙 · 쌍곡선</a><a href="https://adminmrobo.github.io/hilbert_space_lab/"><b>앞 복도</b><br>유클리드 공간 · 힐베르트 공간</a><a href="index.html"><b>목차</b></a></div>
 </div></section>
@@ -494,7 +507,7 @@ function zone(t,x){var s=I(t,x);if(Math.abs(s)<1e-9)return t===0&&x===0?'원점'
 
 var DLG={
  hero:[["doc","doc_board","이번 복도는 방마다 벽시계가 걸려 있어요. 점마다 \"언제\"가 붙습니다."],
-   ["sia","sia_explain","시간도 그냥 한 칸 더 붙이면 되죠? 4칸짜리 유클리드 방!"],
+   ["sia","sia_explain","시간도 그냥 축 하나 더 붙이면 되죠? 축이 4개인 유클리드 방!"],
    ["moa","moa_report","그런데 시간은 초, 거리는 미터잖아요. 그냥 더해도 돼요?"],
    ["asst","asst_report","오늘 제 수식 상자에는 마이너스가 하나 등장합니다. 미리 경고해요."]],
  r1:[["doc","doc_front","택배 조회 화면을 떠올려 봐요. 언제·어디가 한 줄이죠."],["sia","sia_smile","그 한 줄이 점 하나네요!",1],["fly","fly_point","점을 끌어서 언제와 어디를 바꿔 봐."]],
@@ -505,7 +518,7 @@ var DLG={
  r4:[["moa","moa_report","관찰자가 달리면 사건 자리가 바뀌잖아요."],["doc","doc_board","자리는 바뀌어도 미끄러지는 길은 정해져 있어요.",1],["fly","fly_point","속도를 0.6에 놓아 봐. A가 어디로 가?"]],
  r5:[["doc","doc_think","뉴스에서 \"A 때문에 B가 일어났다\"고 하면, 먼저 뭘 확인해야 할까요?"],["robo","robo_wow","서울 불이 부산 불을 켰다!"],["moa","moa_tea","둘이 동시에 켜졌는데요?",1],["fly","fly_point","관찰자 속도를 0.8로 올려 봐. 누가 먼저야?"]],
  r6:[["doc","doc_front","주판봇의 말을 AI 답이라고 생각하고 확인해 봅시다. 틀려도 괜찮아요."],["robo","robo_happy","이 고리 그림 봐! 타임머신 루프 가능!"],["sia","sia_think","점선이 원뿔 밖으로 나가는데요?",1],["fly","fly_point","\"원자료의 고리\" 버튼을 눌러 봐. 어느 마디가 빨개지나."]],
- r7:[["doc","doc_board","식을 한 장의 표로 줄여 봅시다."],["moa","moa_ok","대각선에 −1 하나만 있네요.",1],["fly","fly_point","그 칸을 눌러 +1로 바꿔 봐. 어느 방이 돼?"]],
+ r7:[["doc","doc_board","식을 한 장의 표로 줄여 봅시다."],["moa","moa_ok","대각선에 −1 하나만 있네요.",1],["fly","fly_point","그 항목을 눌러 +1로 바꿔 봐. 어느 방이 돼?"]],
  aic:[["fly","fly_magnify","AI가 유클리드 자를 들고 시공간에 들어왔네. 계산은 맞는데 방을 잘못 골랐어."],["asst","asst_report","−25 + 9 = −16. A는 시간 쪽, B는 +16으로 공간 쪽이에요. 같은 거리가 아니에요!",1]],
  dsia:[["sia","sia_signal","그림이면 한눈에 보여요. 원뿔 안이면 가능!"]],
  dmoa:[["moa","moa_report","테두리 근처는 눈이 속기 쉬워요. 부호를 셀게요."]],
@@ -538,10 +551,10 @@ var v2=V($('#cv2'),function(){var R=U.setup($('#cv2')),g=R.g,w=R.w,h=R.h;U.grid2
   g.strokeStyle='rgba(22,33,43,.5)';g.lineWidth=1.4;g.beginPath();g.moveTo(16,mid);g.lineTo(w-16,mid);g.stroke();U.label(g,20,mid-6,'0',cssv('--muted'));
   VS2.forEach(function(v,i){var p=boost(5,3,v),val=SG2*p[0]*p[0]+p[1]*p[1],x=gap+i*(bw+gap),bh=val*k;g.fillStyle=SG2>0?cssv('--amber'):cssv('--info');g.globalAlpha=.8;g.fillRect(x,val>=0?mid-bh:mid,bw,Math.abs(bh));g.globalAlpha=1;
     U.label(g,x+bw/2,val>=0?mid-bh-8:mid-bh+18,n2(val),cssv('--text'),'center');U.label(g,x+bw/2,h-8,'관찰자 v = '+v,cssv('--muted'),'center');});
-  U.stamp(g,w,SG2>0?'시간 칸 + (모두 더하기)':'시간 칸 − (민코프스키)');});
+  U.stamp(g,w,SG2>0?'시간 항목 + (모두 더하기)':'시간 항목 − (민코프스키)');});
 function up2(){$('#t2').innerHTML=VS2.map(function(v){var p=boost(5,3,v),val=SG2*p[0]*p[0]+p[1]*p[1];return '<tr><td>'+v+'</td><td>('+n2(p[0])+', '+n2(p[1])+')</td><td>'+(SG2>0?'':'−')+n2(p[0])+'² + '+n2(p[1])+'²</td><td><b>'+n2(val)+'</b></td></tr>';}).join('');
   $('#b2p').setAttribute('aria-pressed',String(SG2>0));$('#b2m').setAttribute('aria-pressed',String(SG2<0));$('#b2p').classList.toggle('primary',SG2>0);$('#b2m').classList.toggle('primary',SG2<0);
-  U.ins($('#i2'),SG2>0?[['r','모두 더하면 34 → 16 → 21.56. 같은 두 사건인데 관찰자마다 값이 달라요. 이래서는 "얼마나 떨어졌나"에 합의할 수 없습니다.'],['a','− 빼기 버튼을 눌러 보세요.']]:[['g','시간 칸을 빼니 세 관찰자 모두 −16. 누가 재도 같은 값 — 이것이 시공간 거리²입니다.'],['a','값이 음수예요. 이 부호의 뜻은 3번 방에서.']]);v2.dirty=true;}
+  U.ins($('#i2'),SG2>0?[['r','모두 더하면 34 → 16 → 21.56. 같은 두 사건인데 관찰자마다 값이 달라요. 이래서는 "얼마나 떨어졌나"에 합의할 수 없습니다.'],['a','− 빼기 버튼을 눌러 보세요.']]:[['g','시간 항목을 빼니 세 관찰자 모두 −16. 누가 재도 같은 값 — 이것이 시공간 거리²입니다.'],['a','값이 음수예요. 이 부호의 뜻은 3번 방에서.']]);v2.dirty=true;}
 $('#b2p').onclick=function(){SG2=1;up2();};$('#b2m').onclick=function(){SG2=-1;up2();};up2();
 
 /* ── 3번 방 ── */
@@ -552,7 +565,7 @@ var P3=new P2($('#cv3'),{xr:[-6,6],yr:[-6,6],tick:1,labelTick:2,axes:['자리 x'
 function up3(){var x=B3[0],t=B3[1],s=I(t,x),z=zone(t,x);$('#m3a').textContent='('+n2(t)+', '+n2(x)+')';$('#m3b').textContent=n2(s);$('#m3c').textContent=z;
   var reach=s<=0&&t>0?'닿는다':t===0&&x===0?'—':'닿지 않는다';$('#m3d').textContent=reach;
   var msg=s<0&&t>0?'원뿔 안 위쪽 — O에서 빛보다 느리게 가도 B에 닿습니다. O가 B의 원인이 될 수 있어요.':s<0?'원뿔 안 아래쪽 — B는 O의 과거입니다. 거꾸로 B가 O의 원인일 수는 있어요.':s===0&&(t||x)?'빛 테두리 — 빛을 쏘면 딱 닿는 자리. 거리²는 0이지만 O와 다른 사건입니다.':s>0?'원뿔 바깥 — 빛으로도 시간 안에 못 닿습니다. 서로 영향을 줄 수 없어요.':'O 자신입니다.';
-  U.ins($('#i3'),[[s<0?'g':s>0?'r':'a',msg],['a','거리² = −'+n2(t)+'² + '+n2(x)+'² = '+n2(s)+'.']]);P3.dirty=true;}
+  U.ins($('#i3'),[[s<0?'g':s>0?'r':'a',msg],['a','거리 차 '+n2(Math.abs(x))+'의 제곱 − 시간 차 '+n2(Math.abs(t))+'의 제곱 = '+n2(s)+'.']]);P3.dirty=true;}
 $$('[data-b3]').forEach(function(b){b.onclick=function(){var p=b.dataset.b3.split(',').map(Number);B3=[p[1],p[0]];up3();};});up3();
 
 /* ── 4번 방 ── */
@@ -595,11 +608,11 @@ $('#b6a').onclick=function(){set6('a');};$('#b6b').onclick=function(){set6('b');
 
 /* ── 7번 방 ── */
 var ETA=[-1,1,1,1],D7=[5,3,0,0],NM=['t','x','y','z'];
-function draw7(){var h='';for(var i=0;i<4;i++)for(var j=0;j<4;j++){if(i===j)h+='<button type="button" class="dg'+(ETA[i]<0?' neg':'')+'" data-d7="'+i+'" aria-label="'+NM[i]+' 칸 부호 '+(ETA[i]<0?'−1':'+1')+'">'+(ETA[i]<0?'−1':'1')+'</button>';else h+='<button type="button" tabindex="-1" aria-hidden="true">0</button>';}
+function draw7(){var h='';for(var i=0;i<4;i++)for(var j=0;j<4;j++){if(i===j)h+='<button type="button" class="dg'+(ETA[i]<0?' neg':'')+'" data-d7="'+i+'" aria-label="'+NM[i]+' 항목 부호 '+(ETA[i]<0?'−1':'+1')+'">'+(ETA[i]<0?'−1':'1')+'</button>';else h+='<button type="button" tabindex="-1" aria-hidden="true">0</button>';}
   $('#mx7').innerHTML=h;$$('[data-d7]').forEach(function(b){b.onclick=function(){var i=+b.dataset.d7;ETA[i]=-ETA[i];draw7();};});
   var terms=D7.map(function(d,i){return (ETA[i]<0?'−':'+')+d+'²';}),val=D7.reduce(function(a,d,i){return a+ETA[i]*d*d;},0),neg=ETA.filter(function(e){return e<0;}).length;
-  $('#eq7').innerHTML='(Δt, Δx, Δy, Δz) = (5, 3, 0, 0) → '+terms.join(' ').replace(/^\+/,'')+' = <b>'+n2(val)+'</b>';
-  var name=neg===0?'유클리드 방 (모두 더하기)':neg===1&&ETA[0]<0?'민코프스키 시공간 (시간만 빼기)':neg===1?'빼는 칸이 공간 칸 — 이름만 다를 뿐 같은 구조(시간 역할이 그 칸으로)':'빼는 칸이 둘 이상 — 이 시리즈 밖의 방';
+  $('#eq7').innerHTML='(시간 차, x 차, y 차, z 차) = (5, 3, 0, 0) → '+terms.join(' ').replace(/^\+/,'')+' = <b>'+n2(val)+'</b>';
+  var name=neg===0?'유클리드 방 (모두 더하기)':neg===1&&ETA[0]<0?'민코프스키 시공간 (시간만 빼기)':neg===1?'빼는 항목이 공간 축 — 이름만 다를 뿐 같은 구조(시간 역할이 그 축으로)':'빼는 항목이 둘 이상 — 이 시리즈 밖의 방';
   U.ins($('#i7'),[[neg===1&&ETA[0]<0?'g':'a','지금 표: '+name+'. 값 = '+n2(val)+'.'],['a','유클리드 = diag(1, 1, 1, 1), 민코프스키 = diag(−1, 1, 1, 1). 표 한 장으로 방의 종류가 정해집니다.']]);}
 $('#b7e').onclick=function(){ETA=[1,1,1,1];draw7();};$('#b7m').onclick=function(){ETA=[-1,1,1,1];draw7();};draw7();
 
@@ -607,9 +620,9 @@ $('#b7e').onclick=function(){ETA=[1,1,1,1];draw7();};$('#b7m').onclick=function(
 var CARDS=[[5,3],[3,5],[4,4],[-5,3],[5,4.9],[4.9,5]];
 function truth(c){return I(c[0],c[1])<=0&&c[0]>0;}
 var SIA=[true,false,true,false,false,true];/* 시아(눈): ⑤·⑥을 헷갈림 */
-$('#cards6').innerHTML=CARDS.map(function(c,i){return '<div><span class="muted">카드 '+(i+1)+'</span><b>('+n2(c[0])+', '+n2(c[1])+')</b><span class="muted">Δt, Δx</span></div>';}).join('');
+$('#cards6').innerHTML=CARDS.map(function(c,i){return '<div><span class="muted">카드 '+(i+1)+'</span><b>('+n2(c[0])+', '+n2(c[1])+')</b><span class="muted">시간 차, 거리 차</span></div>';}).join('');
 var shown=false;
-var PD=new P2($('#cvDuel'),{xr:[-6.5,6.5],yr:[-6.5,6.5],tick:1,labelTick:2,axes:['Δx','Δt'],draw:function(g,P){cone(P,6.5);P.pt([0,0],cssv('--text'),'A',4);
+var PD=new P2($('#cvDuel'),{xr:[-6.5,6.5],yr:[-6.5,6.5],tick:1,labelTick:2,axes:['거리 차','시간 차'],draw:function(g,P){cone(P,6.5);P.pt([0,0],cssv('--text'),'A',4);
   CARDS.forEach(function(c,i){var ok=truth(c),col=shown?(ok?cssv('--gfp'):cssv('--eye')):cssv('--amber');P.pt([c[1],c[0]],col,String(i+1),6,i===4?-14:i===5||i===2?16:-12);});}});
 U.Duel({el:'#duel',run:function(){shown=true;return CARDS.map(function(c,i){var t=truth(c),m=truth(c);return {c:c,t:t,s:SIA[i],m:m};});},
   show:function(r,pred){var ns=r.filter(function(x){return x.s===x.t;}).length,nm=r.filter(function(x){return x.m===x.t;}).length,L=function(b){return b?'가능':'불가';};
@@ -625,28 +638,28 @@ U.Duel({el:'#duel',run:function(){shown=true;return CARDS.map(function(c,i){var 
 /* ── 용어 ── */
 U.Gloss({
  '사건':['사건','event','언제·어디를 함께 적은 시공간의 점 하나.'],
- '시공간 거리²':['시공간 거리²(시공간 간격)','spacetime interval','−Δt² + Δx² + Δy² + Δz². 관찰자를 바꿔도 그대로인 부호 있는 값.'],
+ '시공간 거리²':['시공간 거리²(시공간 간격)','spacetime interval','거리 차의 제곱에서 시간 차의 제곱을 뺀 값. 관찰자를 바꿔도 그대로.'],
  '빛원뿔':['빛원뿔','light cone','한 사건에서 빛이 퍼져 나가는 원뿔. 안쪽은 시간 쪽, 테두리는 빛, 바깥은 공간 쪽.'],
  '시간 쪽':['시간 쪽(시간꼴)','timelike','거리²가 음수인 구역. 빛보다 느리게 가도 닿는다.'],
  '공간 쪽':['공간 쪽(공간꼴)','spacelike','거리²가 양수인 구역. 빛으로도 못 닿아 서로 영향을 줄 수 없다.'],
  '빛 테두리':['빛 테두리(빛꼴)','lightlike · null','거리²가 0인 곳. 빛이 딱 닿는 자리.'],
  '관찰자 바꾸기':['관찰자 바꾸기(로렌츠 변환)','Lorentz boost','다른 속도로 움직이는 사람이 적는 시각·자리로 바꾸는 계산.'],
- '쌍곡선':['쌍곡선','hyperbola','−t² + x² = 일정인 점들. 관찰자를 바꾸면 사건은 이 곡선 위를 미끄러진다.'],
+ '쌍곡선':['쌍곡선','hyperbola','시공간 거리²가 같은 점들. 관찰자를 바꾸면 사건은 이 곡선 위를 미끄러진다.'],
  '시간 팽창':['시간 팽창','time dilation','움직이는 시계가 멈춘 사람에게는 느리게 가는 것처럼 보이는 일.'],
- '부호표':['부호표(계량 텐서)','metric tensor η','칸마다 더할지 뺄지를 적은 대각선 표.'],
- '로렌츠 모형 임베딩':['로렌츠 모형 임베딩','Lorentz-model hyperbolic embedding','쌍곡면 위에 데이터를 놓아 나무 모양 관계를 적은 칸에 담는 방법.']
+ '부호표':['부호표(계량 텐서)','metric tensor η','항목마다 더할지 뺄지를 적은 대각선 표.'],
+ '로렌츠 모형 임베딩':['로렌츠 모형 임베딩','Lorentz-model hyperbolic embedding','쌍곡면 위에 데이터를 놓아 나무 모양 관계를 적은 축에 담는 방법.']
 },['사건','시공간 거리²','빛원뿔','관찰자 바꾸기','쌍곡선','부호표']);
 
 /* ── 퀴즈 ── */
 U.Study({quiz:{
  r1:[{q:'사건 (−2, 4)는 O(0, 0)보다 언제 일어난 일인가요? (시각, 자리) 순서입니다.',o:['2만큼 먼저','2만큼 나중','4만큼 먼저','같은 시각'],a:0,why:'첫째 숫자가 시각이고 −2이니 O보다 2만큼 앞입니다.',hint:'1번 방 그림에서 아래쪽은 과거였죠.'}],
- r2:[{q:'O에서 사건 (6, 2)까지의 시공간 거리²는?',o:['−32','40','32','−40'],a:0,why:'−6² + 2² = −36 + 4 = −32.',hint:'시간 칸만 빼고, 자리 칸은 더합니다.'}],
+ r2:[{q:'O에서 사건 (6, 2)까지의 시공간 거리²는?',o:['−32','40','32','−40'],a:0,why:'−6² + 2² = −36 + 4 = −32.',hint:'시간 항목만 빼고, 자리 항목은 더합니다.'}],
  r3:[{q:'사건 (3, 3)은 어느 구역인가요?',o:['빛 테두리 (거리² 0)','시간 쪽','공간 쪽','원점'],a:0,why:'−9 + 9 = 0. 빛이 딱 닿는 자리입니다.',hint:'t² 와 x² 를 비교하세요.'}],
  r4:[{q:'관찰자 속도를 바꾸면 사건 A(5, 3)의 시공간 거리²는?',o:['−16 그대로','속도에 따라 커진다','0이 된다','양수로 바뀐다'],a:0,why:'사건은 거리²가 같은 쌍곡선 위를 미끄러질 뿐, 값은 −16 그대로입니다.',hint:'4번 방 표의 마지막 열.'}],
  r5:[{q:'O가 사건 B의 원인이 될 수 있으려면?',o:['거리² ≤ 0이고 B가 나중','거리² > 0','B가 먼저','자리 차가 0'],a:0,why:'판정 규칙 ① 거리² ≤ 0 ② Δt > 0. 둘 다 맞아야 합니다.',hint:'조수의 칠판 두 줄.'}],
  r6:[{q:'원자료의 고리(t₁ → t₂ → t₁)가 평평한 시공간에서 불가능한 까닭은?',o:['돌아오는 마디에서 시각이 줄어들어서','고리가 너무 길어서','빛이 고리를 막아서','관찰자가 없어서'],a:0,why:'원뿔 안의 길은 누구에게나 시각이 늘어나기만 합니다. 돌아오려면 과거로 가는 마디가 필요해요.',hint:'"원자료의 고리" 버튼을 누르고 빨간 마디를 보세요.'}],
- r7:[{q:'부호표 diag(1, 1, 1, 1)은 어느 방인가요?',o:['유클리드 방','민코프스키 시공간','힐베르트 방의 곡선','어느 방도 아니다'],a:0,why:'모든 칸을 더하니 앞 복도의 유클리드 거리²입니다.',hint:'7번 방의 "유클리드 표" 버튼.'}],
- aic:[{q:'AI 답의 첫 줄에서 잘못된 곳은?',o:['시간 칸을 더했다 (빼야 한다)','제곱근을 씌웠다','5와 3을 바꿔 썼다','틀린 곳이 없다'],a:0,why:'시공간 거리²는 −5² + 3² = −16입니다. 유클리드 방의 자를 그대로 쓴 실수예요.',hint:'2번 방의 부호 스위치.'},
+ r7:[{q:'부호표 diag(1, 1, 1, 1)은 어느 방인가요?',o:['유클리드 방','민코프스키 시공간','힐베르트 방의 곡선','어느 방도 아니다'],a:0,why:'모든 항목을 더하니 앞 복도의 유클리드 거리²입니다.',hint:'7번 방의 "유클리드 표" 버튼.'}],
+ aic:[{q:'AI 답의 첫 줄에서 잘못된 곳은?',o:['시간 항목을 더했다 (빼야 한다)','제곱근을 씌웠다','5와 3을 바꿔 썼다','틀린 곳이 없다'],a:0,why:'시공간 거리²는 −5² + 3² = −16입니다. 유클리드 방의 자를 그대로 쓴 실수예요.',hint:'2번 방의 부호 스위치.'},
    {q:'AI 답의 셋째 줄 "O는 A와 B 둘 다의 원인"은?',o:['A만 가능, B는 불가','둘 다 가능','둘 다 불가','B만 가능'],a:0,why:'A는 거리² −16에 나중이라 통과, B는 +16(공간 쪽)이라 불가입니다.',hint:'5번 방의 판정 규칙 두 줄.'}],
  duel:[{q:'카드 (−5, 3)이 "불가"인 까닭은?',o:['B가 A보다 과거라서 (규칙 ②)','거리²가 양수라서','빛 테두리라서','숫자가 너무 커서'],a:0,why:'거리²는 −16으로 시간 쪽이지만 Δt가 음수 — 원뿔 아래쪽, 과거입니다.',hint:'칠판의 두 번째 줄.'}]
 }});

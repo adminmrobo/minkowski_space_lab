@@ -1,5 +1,5 @@
 // 민코프스키 시공간 해설 — "숫자로 한 번 해 보기" 검산
-// 실행: node code/check_minkowski.js   (c = 1, 공간은 x 한 칸)
+// 실행: node code/check_minkowski.js   (c = 1, 공간은 x 한 축)
 let fail = 0;
 const near = (a, b, eps = 1e-9) => Math.abs(a - b) < eps;
 function check(name, ok, got) {
@@ -7,7 +7,7 @@ function check(name, ok, got) {
   if (!ok) fail++;
 }
 const interval = (t, x) => -t * t + x * x;            // 부호 약속 (−, +)
-const euclid = (t, x) => t * t + x * x;               // 시간 칸도 더하면
+const euclid = (t, x) => t * t + x * x;               // 시간 항목도 더하면
 const boost = (t, x, v) => {                          // 관찰자 바꾸기
   const g = 1 / Math.sqrt(1 - v * v);
   return [g * (t - v * x), g * (x - v * t)];

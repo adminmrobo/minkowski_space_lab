@@ -47,11 +47,11 @@ def write(n, kg, refs, mt):
 P = 'm0_orientation'
 m0n = [
  N('lab:concept/rotation-invariance', 'Concept', '돌려도 길이는 그대로', 'Rotation preserves length', P, '#bag1', df='화살표를 원점 둘레로 돌려도 x² + y²는 변하지 않아 끝점은 같은 원 위에 있다.', fam='math'),
- N('lab:concept/positive-norm', 'Concept', '길이²는 언제나 0 이상', 'Positive-definite norm', P, '#bag2', df='칸마다 제곱해서 더하므로 길이²는 0 이상이고, 0은 원점뿐이다.', fam='math'),
+ N('lab:concept/positive-norm', 'Concept', '길이²는 언제나 0 이상', 'Positive-definite norm', P, '#bag2', df='항목마다 제곱해서 더하므로 길이²는 0 이상이고, 0은 원점뿐이다.', fam='math'),
  N('lab:concept/hyperbola', 'Concept', '쌍곡선', 'Hyperbola', P, '#bag3', df='x² − y² = 일정인 점들. 일정한 값이 0이면 두 대각선이 된다.', fam='math'),
  N('lab:sim/m0-bag', 'Simulation', '가방 점검 실험 세 개', 'Bag-check experiments', P, '#bag', df='돌리기, 제곱 막대, 원과 쌍곡선 겹쳐 그리기.'),
- N('lab:concept/minkowski-space', 'Concept', '민코프스키 시공간', 'Minkowski space', 'm1_clock_corridor', 'm1_clock_corridor.html#r2', df='시간 1칸과 공간 3칸을 묶고, 시간 칸만 빼서 거리²를 재는 시공간.'),
- N('lab:concept/euclidean-space', 'Concept', '유클리드 공간', 'Euclidean space', 'e1_ruler_rooms', HSL + 'e1_ruler_rooms.html#r1', df='자와 각도기가 있는 n칸짜리 방.'),
+ N('lab:concept/minkowski-space', 'Concept', '민코프스키 시공간', 'Minkowski space', 'm1_clock_corridor', 'm1_clock_corridor.html#r2', df='시간 1개와 공간 3개의 축을 묶고, 시간 항목만 빼서 거리²를 재는 시공간.'),
+ N('lab:concept/euclidean-space', 'Concept', '유클리드 공간', 'Euclidean space', 'e1_ruler_rooms', HSL + 'e1_ruler_rooms.html#r1', df='자와 각도기가 있는 축이 n개인 방.'),
  N('lab:concept/hilbert-space', 'Concept', '힐베르트 공간', 'Hilbert space', 'h1_arrow_rooms', HSL + 'h1_arrow_rooms.html#r1', df='길이·각도·그림자가 모두 되는 끝없는 방.'),
  N('lab:question/m0-ready', 'Question', '시계가 걸린 복도에 들어갈 준비가 됐나?', 'Ready for the clock corridor?', P, '#check'),
 ]
@@ -78,7 +78,7 @@ NK = {"id": "nickel_kiela_2018", "type": "paper-conference",
               "verified": {"title": True, "author": True, "year": True, "url": True}, "checkedBy": DATE}}
 m1n = [
  N('lab:concept/event', 'Concept', '사건', 'Event', P, '#r1', df='언제·어디를 함께 적은 시공간의 점 하나.'),
- N('lab:concept/minkowski-space', 'Concept', '민코프스키 시공간', 'Minkowski space', P, '#r2', df='시간 1칸과 공간 3칸을 묶고, 시간 칸만 빼서 거리²를 재는 시공간.'),
+ N('lab:concept/minkowski-space', 'Concept', '민코프스키 시공간', 'Minkowski space', P, '#r2', df='시간 1개와 공간 3개의 축을 묶고, 시간 항목만 빼서 거리²를 재는 시공간.'),
  N('lab:concept/spacetime-interval', 'Concept', '시공간 거리²', 'Spacetime interval', P, '#r2', df='−Δt² + Δx² + Δy² + Δz². 관찰자를 바꿔도 그대로인 부호 있는 값.'),
  N('lab:concept/light-cone', 'Concept', '빛원뿔', 'Light cone', P, '#r3', df='한 사건에서 빛이 퍼지는 원뿔. 안쪽 시간 쪽(음수), 테두리 빛(0), 바깥 공간 쪽(양수).'),
  N('lab:concept/lorentz-boost', 'Concept', '관찰자 바꾸기(로렌츠 변환)', 'Lorentz boost', P, '#r4', df="t′ = γ(t − vx), x′ = γ(x − vt). 사건은 거리²가 같은 쌍곡선 위를 미끄러진다."),

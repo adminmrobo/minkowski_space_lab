@@ -30,10 +30,21 @@ function attach(H,kg,refs,meta){
   H=H.replace('</head>',bh+'</head>');
   let i=H.lastIndexOf('<footer'),j=H.lastIndexOf('</body>'),p=(i>=0&&i<j)?i:j;H=H.slice(0,p)+body+H.slice(p);
   j=H.lastIndexOf('</body>');H=H.slice(0,j)+sc+H.slice(j);return H;}
+const IMGD=path.join(B,'img');
+const b64=n=>{const f=path.join(IMGD,n+'.webp');return fs.existsSync(f)?'data:image/webp;base64,'+fs.readFileSync(f).toString('base64'):null;};
+const ALT={cover_index:'벽시계가 걸린 흰 연구실 복도와 바닥의 빛원뿔 앞에 선 연구실 식구들 (픽셀 그림)',cover_m0:'가방에서 자·끝없는 두루마리·쌍곡선 부메랑을 꺼내는 시아와 연구실 식구들 (픽셀 그림)',cover_m1:'빛원뿔을 사이에 두고 선 시아·모아와 심판 깃발을 든 하루 (픽셀 그림)'};
+function images(H){
+  // 표지: 그림이 있으면 그림판·캐릭터·준비 중 표시를 내리고 그림을 넣는다
+  H=H.replace(/<div class="cover" id="cover" data-img="([a-z0-9_]+)"><div class="frame">([\s\S]*?)<\/div><\/div>/,(m,n,inner)=>{const u=b64(n);if(!u)return m;
+    inner=inner.replace(/<canvas id="coverCv"([^>]*)><\/canvas>/,'<canvas id="coverCv"$1 hidden></canvas>').replace(/<div class="cast4">[\s\S]*?<\/div>/,'').replace(/<span class="badge">[^<]*<\/span>/,'').replace(/<span class="cap">[^<]*<\/span>/,'');
+    return '<div class="cover" id="cover" data-img="'+n+'"><div class="frame"><img class="art pix" src="'+u+'" alt="'+(ALT[n]||'')+'" width="1600" height="900">'+inner+'</div></div>';});
+  // 장면: <!--@@SCENE:이름|설명@@-->
+  H=H.replace(/<!--@@SCENE:([a-z0-9_]+)\|([^@]*)@@-->/g,(m,n,alt)=>{const u=b64(n);return u?'<figure class="scene"><img class="pix" src="'+u+'" alt="'+alt+'" width="1200" height="800" loading="lazy"></figure>':'';});
+  return H;}
 const pages=[['idx','index.html'],['m0','m0_orientation.html'],['m1','m1_clock_corridor.html']];
 for(const [n,out] of pages){
   const src=n+'.src.html';if(!fs.existsSync(path.join(B,src)))continue;
-  let H=rd(src).replace('<!--@@CSS@@-->','<style>\n'+css+'\n</style>')
+  let H=images(rd(src)).replace('<!--@@CSS@@-->','<style>\n'+css+'\n</style>')
     .replace('/*@@SPRITES@@*/',()=>sprites).replace('/*@@COMMON@@*/',()=>common).replace('/*@@PLANE@@*/',()=>plane);
   const kf=path.join(B,'kg_'+n+'.json');
   if(fs.existsSync(kf))H=attach(H,JSON.parse(fs.readFileSync(kf,'utf8')),JSON.parse(rd('refs_'+n+'.json')),JSON.parse(rd('meta_'+n+'.json')));
